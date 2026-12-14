@@ -13,6 +13,16 @@
   <a href="https://orcid.org/0009-0008-9249-9983"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-0009--0008--9249--9983-A78BFA?style=flat-square&logo=orcid&logoColor=white"></a>
   <a href="https://junaidaliop.github.io/assets/pdf/cv.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-PDF-22D3EE?style=flat-square&logo=adobeacrobatreader&logoColor=white"></a>
   <a href="mailto:muhammadjunaidaliasifraja@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-contact-7C3AED?style=flat-square&logo=protonmail&logoColor=white"></a>
+  <br>
+  <a href="https://www.linkedin.com/in/muhammad-junaid-ali-asif-raja"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-profile-7C3AED?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://x.com/junaidaliop"><img alt="X" src="https://img.shields.io/badge/X-%40junaidaliop-22D3EE?style=flat-square&logo=x&logoColor=white"></a>
+  <a href="https://bsky.app/profile/junaidaliop.bsky.social"><img alt="Bluesky" src="https://img.shields.io/badge/Bluesky-%40junaidaliop-A78BFA?style=flat-square&logo=bluesky&logoColor=white"></a>
+  <a href="https://www.researchgate.net/profile/Muhammad-Junaid-Ali-Asif-Raja"><img alt="ResearchGate" src="https://img.shields.io/badge/ResearchGate-profile-7C3AED?style=flat-square&logo=researchgate&logoColor=white"></a>
+  <a href="https://openreview.net/profile?id=~Muhammad_Junaid_Ali_Asif_Raja1"><img alt="OpenReview" src="https://img.shields.io/badge/OpenReview-profile-22D3EE?style=flat-square"></a>
+  <a href="https://dblp.org/pid/392/7487.html"><img alt="dblp" src="https://img.shields.io/badge/dblp-392%2F7487-A78BFA?style=flat-square&logo=dblp&logoColor=white"></a>
+  <a href="https://www.webofscience.com/wos/author/record/OHU-6176-2025"><img alt="Web of Science" src="https://img.shields.io/badge/Web%20of%20Science-OHU--6176--2025-7C3AED?style=flat-square&logo=clarivate&logoColor=white"></a>
+  <a href="https://www.scopus.com/authid/detail.uri?authorId=59364016000"><img alt="Scopus" src="https://img.shields.io/badge/Scopus-59364016000-22D3EE?style=flat-square&logo=elsevier&logoColor=white"></a>
+  <a href="https://openalex.org/A5106889236"><img alt="OpenAlex" src="https://img.shields.io/badge/OpenAlex-A5106889236-A78BFA?style=flat-square"></a>
 </p>
 
 ```toml
