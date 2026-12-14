@@ -19,7 +19,7 @@
 [profile]
 name        = "Muhammad Junaid Ali Asif Raja"
 role        = "Machine Learning Research"
-position    = "Direct PhD"
+position    = "PhD Candidate"
 lab         = "Fractional Intelligent Computing Lab"
 affiliation = "National Yunlin University of Science & Technology"
 location    = "Douliu, Taiwan"
@@ -30,10 +30,12 @@ scholar     = "https://scholar.google.com/citations?user=9VTFIJcAAAAJ"
 orcid       = "0009-0008-9249-9983"
 cv          = "https://junaidaliop.github.io/assets/pdf/cv.pdf"
 email       = "muhammadjunaidaliasifraja@gmail.com"
+x           = "https://x.com/junaidaliop"
+bluesky     = "https://bsky.app/profile/junaidaliop.bsky.social"
 
 [status]
 open-to     = ["collaborations", "internships", "fractional-DL discussions"]
-last-update = "2026-07"
+last-update = "2026-12"
 ```
 
 ---
